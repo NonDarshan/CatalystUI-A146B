@@ -91,7 +91,7 @@ if [[ -f "$BUILDPROP" ]]; then
         printf '\n# CatalystUI\nro.catalyst.build=1\n' >> "$BUILDPROP"
     fi
     # Add your custom build.prop changes below, e.g.:
-    # sedi 's|^ro.product.model=.*|ro.product.model=CatalystUI A14|' "$BUILDPROP"
+    sedi 's|^ro.product.model=.A146B|ro.product.model=CatalystUI A14|' "$BUILDPROP"
 fi
 
 echo "✅ Feature injection complete."
